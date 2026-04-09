@@ -8,9 +8,8 @@ require (
 	github.com/zenon-network/go-zenon v0.0.7-alphanet.0.20240326090609-429e853ba038
 )
 
-// Replace with local go-zenon that includes PTLC, BitcoinSPV, Governance, and AtomicSwap contracts.
-// Remove this replace directive once go-zenon publishes a tagged release with these contracts.
-replace github.com/zenon-network/go-zenon => ../../zenon-network/go-zenon
+// NOTE: Requires go-zenon with PTLC, BitcoinSPV, Governance, and AtomicSwap contracts.
+// See https://github.com/ZenonOrg/go-zenon branch feature/ptlc
 
 require (
 	github.com/btcsuite/btcd/btcec/v2 v2.2.0 // indirect
